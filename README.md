@@ -11,9 +11,9 @@
 
 ## 📖 Project Overview
 
-This project is a Machine Learning based web application that predicts whether a movie review is **Positive** or **Negative**.
+This project is a Machine Learning-based web application that predicts whether a movie review is **Positive** or **Negative**.
 
-The system analyzes user input reviews and classifies sentiment using Natural Language Processing (NLP) techniques and Machine Learning.
+The system analyzes user-input movie reviews and classifies sentiment using Natural Language Processing (NLP) techniques and Machine Learning.
 
 This project was developed as part of the **Horizon Intern Internship Program** under the **Machine Learning Domain**.
 
@@ -56,7 +56,11 @@ The objective of this project is to build a sentiment analysis system capable of
 
 ## 📂 Dataset Information
 
-Dataset used: IMDb Movie Reviews Dataset
+Dataset used: **IMDb Movie Reviews Dataset**
+
+### 🔗 Dataset Source
+
+https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
 
 * Total Reviews: **50,000**
 * Classes: **2**
@@ -97,21 +101,21 @@ Dataset used: IMDb Movie Reviews Dataset
 
 ## 🚀 Installation
 
-Clone repository:
+### Clone Repository
 
-```bash id="4ktcbg"
-git clone <your-github-repo-link>
+```bash
+git clone https://github.com/2317033/Horizon-Intern-Sentiment-Analysis-Movie-Reviews.git
 ```
 
-Install dependencies:
+### Install Dependencies
 
-```bash id="c86kca"
+```bash
 pip install streamlit pandas numpy scikit-learn nltk plotly joblib
 ```
 
-Run application:
+### Run Application
 
-```bash id="2jryzt"
+```bash
 streamlit run app.py
 ```
 
@@ -147,20 +151,20 @@ streamlit run app.py
 
 ### Positive Review
 
-Input:
+**Input:**
 This movie was absolutely fantastic with amazing acting.
 
-Output:
+**Output:**
 Positive Review 😊
 
 ---
 
 ### Negative Review
 
-Input:
+**Input:**
 Worst movie ever. Complete waste of time.
 
-Output:
+**Output:**
 Negative Review 😞
 
 ---
